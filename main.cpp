@@ -6,5 +6,7 @@ int main() {
 
     std::cout << a;
 
+    std::cout << "Kekekekkekeke";
+
     return 0;
 }
